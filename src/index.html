@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h1>To-Do App</h1>
+
+            <div class="projects-section">
+                <h2>Projects</h2>
+                <div id="projects-list"></div>
+                <button id="add-project-btn" class="add-project">+ Add Project</button>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="project-header">
+                <h2 id="current-project-title">My Tasks</h2>
+                <button id="add-todo-btn" class="add-todo-btn">+ Add To-Do</button>
+            </div>
+
+            <div id="todos-list" class="todos-container">
+                <!-- Todos will be rendered here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Todo Modal -->
+    <div id="todo-modal" class="modal">
+        <div class="modal-content">
+            <h2 id="todo-modal-title">Add New To-Do</h2>
+
+            <div class="form-group">
+                <label for="todo-title">Title *</label>
+                <input type="text" id="todo-title" placeholder="What needs to be done?">
+            </div>
+
+            <div class="form-group">
+                <label for="todo-project">Project *</label>
+                <select id="todo-project">
+                    <!-- Projects will be filled dynamically -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="todo-description">Description</label>
+                <textarea id="todo-description" placeholder="Add details..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="todo-due-date">Due Date</label>
+                <input type="date" id="todo-due-date">
+            </div>
+
+            <div class="form-group">
+                <label for="todo-priority">Priority</label>
+                <select id="todo-priority">
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="todo-notes">Notes</label>
+                <textarea id="todo-notes" placeholder="Additional notes..."></textarea>
+            </div>
+
+            <div class="checklist">
+                <label>Checklist</label>
+                <div id="checklist-container"></div>
+                <button type="button" id="add-checklist-btn" class="add-checklist-item">+ Add Checklist Item</button>
+            </div>
+
+            <div class="modal-actions">
+                <button id="cancel-todo-btn" class="btn btn-secondary">Cancel</button>
+                <button id="save-todo-btn" class="btn btn-primary">Save To-Do</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <h2>Add New Project</h2>
+
+            <div class="form-group">
+                <label for="project-name">Project Name *</label>
+                <input type="text" id="project-name" placeholder="Enter project name">
+            </div>
+
+            <div class="modal-actions">
+                <button id="cancel-project-btn" class="btn btn-secondary">Cancel</button>
+                <button id="save-project-btn" class="btn btn-primary">Save Project</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
